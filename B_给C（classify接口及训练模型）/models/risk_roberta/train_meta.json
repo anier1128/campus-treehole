@@ -1,0 +1,10 @@
+{
+  "base_model": "models/chinese-roberta-wwm-ext",
+  "max_len": 256,
+  "epochs": 3,
+  "lr": 2e-05,
+  "limit": 0,
+  "n_train": 3200,
+  "class_weight": true,
+  "elapsed_sec": 5479.2
+}

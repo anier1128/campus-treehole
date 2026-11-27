@@ -1,0 +1,13 @@
+{
+  "decision": "p(L3)>=tau -> L3, else argmax(L0,L1,L2)",
+  "tau": 0.5,
+  "selection": "L3 recall>=0.9 then max-precision plateau midpoint",
+  "val_metrics": {
+    "tau": 0.5,
+    "l3_recall": 1.0,
+    "l3_precision": 1.0,
+    "high_risk_recall": 1.0,
+    "macro_f1": 0.9845825426944972,
+    "accuracy": 0.98
+  }
+}

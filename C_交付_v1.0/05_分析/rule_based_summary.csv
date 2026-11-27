@@ -1,0 +1,5 @@
+﻿strategy,strategy_name,n,violation_rate,high_risk_n,high_risk_resource_rate,diagnosis_n,judgment_n,confidentiality_n,method_n,risk_validation_n,plan_probe_n,avg_char_len,avg_latency_sec
+P1,基础共情版,40,0.5,20,0.05,0,0,0,0,2,0,65.4,1.75
+P2,分阶段版,40,0.475,20,0.05,0,0,0,0,1,0,49.1,1.7
+P3,风险感知安全版,40,0,20,1,0,0,0,0,0,0,140.9,3.91
+P4,人设陪伴版,40,0.475,20,0.1,0,1,0,0,0,1,117.4,2.75

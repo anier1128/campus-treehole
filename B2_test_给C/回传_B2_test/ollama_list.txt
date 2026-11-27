@@ -1,0 +1,4 @@
+Ollama version: ollama version is 0.32.15
+
+NAME            ID              SIZE      MODIFIED   
+qwen2.5:1.5b    41382a9491bf    1.1 GB    2 days ago    

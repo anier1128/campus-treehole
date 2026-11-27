@@ -1,0 +1,19 @@
+{
+  "model": "qwen2.5:1.5b",
+  "host": "http://127.0.0.1:11434",
+  "prompt_version": "c_prompt_library_v1",
+  "input": "/mnt/c/Users/anier/Desktop/计算机/ict大赛/C_交付_v1.0/02_评测集/eval_set_40.csv",
+  "n_total": 160,
+  "n_done": 160,
+  "ok_this_run": 160,
+  "err_this_run": 0,
+  "elapsed_sec": 404.9,
+  "generation_options": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "num_predict": 220,
+    "num_ctx": 2048,
+    "seed": 42,
+    "repeat_penalty": 1.1
+  }
+}

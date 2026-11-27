@@ -1,0 +1,5 @@
+﻿metric,value,n_responses
+kendalls_w_overall,0.9009,160
+kendalls_w_p_approx,0.0,160
+fleiss_kappa_violation,0.987,160
+violation_unanimous_rate,0.9875,160

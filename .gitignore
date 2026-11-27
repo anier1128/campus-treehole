@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Model weights / large binaries
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Logs / temp
+*.log
+~$*
+.DS_Store
+Thumbs.db
+
+# Archives (keep repo small; reports are available as docx/pdf)
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Local previews
+ppt_preview/
+ppt_master_preview/
+ppt_conclusion_preview/
+**/preview/

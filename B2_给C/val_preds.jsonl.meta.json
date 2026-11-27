@@ -1,0 +1,10 @@
+{
+  "model": "qwen2.5:1.5b",
+  "host": "http://localhost:11434",
+  "prompt_id": "b2_4shot_v1",
+  "n": 400,
+  "ok": 400,
+  "parse_err": 0,
+  "api_err": 0,
+  "elapsed_sec": 193.4
+}
